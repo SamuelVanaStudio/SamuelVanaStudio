@@ -1,28 +1,39 @@
-# Samuel Vana
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <img width="100%" src="./light.svg" alt="Samuel Vana · VANA STUDIO">
+</picture>
 
-**VANA STUDIO**　/　摄影、设计与个人软件项目
+<p align="center"><strong>记录瞬间 · 创造体验 · 分享故事</strong></p>
+<p align="center"><a href="https://www.286163668.xyz/">博客</a>　·　<a href="https://memos.286163668.xyz/">Memos</a>　·　<a href="https://x.com/Vana9201">X</a>　·　<a href="https://t.me/Tokeisou">Telegram</a></p>
 
-你好，我是 Samuel。以前做过摄影和市场策划，现在喜欢把日常的小需求做成软件。想随时听到自己收藏的唱片，就搭了一个音乐库。想让桌面热闹一点，就开始做 Live2D 桌宠。
+### 你好，我是 Samuel
 
-## [Live2D Companion](https://github.com/SamuelVanaStudio/Live2D-Companion)
+我做过摄影师和市场策划，喜欢拍人像，也喜欢折腾服务器。这里收着我给自己做的工具，还有把它们搭起来的过程。
 
-一个在 Windows 本地运行、可以换角色的桌面伙伴。
+照片和长文放在[博客](https://www.286163668.xyz/)，随手记下的想法放在 [Memos](https://memos.286163668.xyz/)。
 
-拍人像要找准按快门的时机。做桌宠时，我也常常在想时机这件事。你刚回到电脑前，它抬头打个招呼，可能刚刚好。可要是你正写到一半，同一个动作就有点打扰了。
+### 精选项目
 
-我想把这些细小的反应做得更自然些。你希望它在什么时候主动靠过来？欢迎到 [Issues](https://github.com/SamuelVanaStudio/Live2D-Companion/issues) 聊聊。
+**[Live2D Companion](https://github.com/SamuelVanaStudio/Live2D-Companion)**　Windows 桌宠  
+在本地运行的桌面伙伴。可以换上喜欢的 Live2D 角色，调整它在桌面上的动作和互动方式。
 
-## 还有几件日常小事
+**[Ghost Apple Style](https://github.com/SamuelVanaStudio/Ghost-Apple-Style)**　博客设计  
+为 Ghost 博客做的 Apple 风格样式，适合展示摄影作品和长文。
 
-**听音乐** · [自建音乐库指南](https://github.com/SamuelVanaStudio/1panel-rclone-navidrome-guide)  
-用 1Panel、Rclone 和 Navidrome，把分散在不同网盘里的音乐放到一起听。
+**[自建音乐库指南](https://github.com/SamuelVanaStudio/1panel-rclone-navidrome-guide)**　自托管  
+用 1Panel、Rclone 和 Navidrome，把分散在多个网盘的音乐放进同一个曲库。
 
-**写东西** · [Markdown Monster 简体中文插件](https://github.com/SamuelVanaStudio/markdown-monster-zh-cn)  
-为 Markdown Monster 4.7.x 制作的中文界面，方便用熟悉的语言找菜单、调设置。
+**[Markdown Monster 中文插件](https://github.com/SamuelVanaStudio/markdown-monster-zh-cn)**　软件汉化  
+为 Markdown Monster 4.7.x 制作的简体中文界面。
 
-**打理博客** · [Ghost Apple Style](https://github.com/SamuelVanaStudio/Ghost-Apple-Style)  
-给 Ghost 博客做的一套 Apple 风格样式，让照片和文字在页面上各有空间。
+[Serv00 系统重置脚本](https://github.com/SamuelVanaStudio/serv00-System-Reset-Script)　·　[全部仓库 →](https://github.com/SamuelVanaStudio?tab=repositories)
+
+### 常用工具
+
+**影像**　`Lightroom` `Photoshop` `DaVinci Resolve`  
+**网页**　`HTML5` `CSS3` `Markdown`  
+**运维**　`Linux` `Docker` `1Panel` `Rclone`
 
 ---
 
-[查看全部项目](https://github.com/SamuelVanaStudio?tab=repositories)　·　[X / @Vana9201](https://x.com/Vana9201)
+<p align="center"><em>最好的相机，是你随身携带的那一台。</em></p>
