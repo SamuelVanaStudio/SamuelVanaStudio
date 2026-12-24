@@ -1,52 +1,28 @@
-<div align="center">
+# Samuel Vana
 
-# Hi, I'm Tokeisou Samueru! 👋
+**VANA STUDIO**　/　摄影、设计与个人软件项目
 
-**记录瞬间 · 创造体验 · 分享故事**
+你好，我是 Samuel。以前做过摄影和市场策划，现在喜欢把日常的小需求做成软件。想随时听到自己收藏的唱片，就搭了一个音乐库。想让桌面热闹一点，就开始做 Live2D 桌宠。
 
-[<img src="https://img.shields.io/badge/Blog-286163668.xyz-blue?style=flat-square&logo=ghost">](https://www.286163668.xyz/)
-[<img src="https://img.shields.io/badge/X-%40TokeisouSamueru-black?style=flat-square&logo=x">](https://x.com/Vana9201)
-[<img src="https://img.shields.io/badge/Telegram-Tokeisou-blue?style=flat-square&logo=telegram">](https://t.me/Tokeisou)
+## [Live2D Companion](https://github.com/SamuelVanaStudio/Live2D-Companion)
 
-</div>
+一个在 Windows 本地运行、可以换角色的桌面伙伴。
 
----
+拍人像要找准按快门的时机。做桌宠时，我也常常在想时机这件事。你刚回到电脑前，它抬头打个招呼，可能刚刚好。可要是你正写到一半，同一个动作就有点打扰了。
 
-### 💡 关于我
-* 曾任摄影师与市场策划，现于**技术与创作**的交汇处探索。
-* 专注领域：人像摄影 • 内容创作 • VPS 架构 • 简约设计。
-* 相信出色的作品源于对细节的极致关注。
+我想把这些细小的反应做得更自然些。你希望它在什么时候主动靠过来？欢迎到 [Issues](https://github.com/SamuelVanaStudio/Live2D-Companion/issues) 聊聊。
 
----
+## 还有几件日常小事
 
-### 🛠️ 常用工具与技术
+**听音乐** · [自建音乐库指南](https://github.com/SamuelVanaStudio/1panel-rclone-navidrome-guide)  
+用 1Panel、Rclone 和 Navidrome，把分散在不同网盘里的音乐放到一起听。
 
-#### 创作 & 设计
-<p>
-  <img src="https://img.shields.io/badge/Lightroom-31A8FF?style=flat-square&logo=adobelightroom&logoColor=white">
-  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white">
-  <img src="https://img.shields.io/badge/DaVinci%20Resolve-000000?style=flat-square&logo=davinciresolve&logoColor=white">
-</p>
+**写东西** · [Markdown Monster 简体中文插件](https://github.com/SamuelVanaStudio/markdown-monster-zh-cn)  
+为 Markdown Monster 4.7.x 制作的中文界面，方便用熟悉的语言找菜单、调设置。
 
-#### 开发 & 运维
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-</p>
+**打理博客** · [Ghost Apple Style](https://github.com/SamuelVanaStudio/Ghost-Apple-Style)  
+给 Ghost 博客做的一套 Apple 风格样式，让照片和文字在页面上各有空间。
 
 ---
 
-### 🚀 精选项目
-
-* **[博客](https://www.286163668.xyz/)**：基于 Ghost 构建，分享摄影心得、生活与技术探索[cite: 1]。
-* **[Memos](https://memos.286163668.xyz/)**：轻量级笔记系统，记录日常灵感与技术碎片[cite: 1]。
-* **[Serv00 重置脚本](https://github.com/SamueruTokeisou/serv00-System-Reset-Script)**：轻量高效的 VPS 系统重置与运维工具[cite: 1]。
-
----
-
-<div align="center">
-  <em>"最好的相机，是你随身携带的那一台。"</em>
-</div>
+[查看全部项目](https://github.com/SamuelVanaStudio?tab=repositories)　·　[X / @Vana9201](https://x.com/Vana9201)
